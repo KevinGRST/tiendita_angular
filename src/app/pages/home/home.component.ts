@@ -11,6 +11,9 @@ import { CommonModule } from '@angular/common';
 export class HomeComponent {
   title = 'Tiendita';
 
-  constructor() { }
+  constructor() {
+    console.log("Hola, mundo!");
+
+  }
 
 }
