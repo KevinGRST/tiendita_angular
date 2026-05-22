@@ -115,4 +115,4 @@ tienda-online/
 
 ## 👤 Autor
 
-Hecho por **Tu Nombre** — [@usuario](https://github.com/usuario)
+Hecho por **KevinGRST** — [@kevingrst](https://github.com/kevingrst)
