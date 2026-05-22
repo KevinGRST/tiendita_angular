@@ -1,59 +1,66 @@
-# Tiendita
+# Tienda Online
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.5.
+Una app web sencilla donde puedes ver productos, agregarlos al carrito y hacer tu compra.
 
-## Development server
+---
 
-To start a local development server, run:
+## ¿Con qué está hecho?
 
-```bash
-ng serve
-```
+- HTML, CSS y JavaScript
+- React para el frontend
+- Node.js para el backend
+- MySQL para la base de datos
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+---
 
-## Code scaffolding
+## ¿Cómo correrlo?
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+1. Clona el repo:
 
 ```bash
-ng generate --help
+git clone https://github.com/usuario/tienda-online.git
 ```
 
-## Building
-
-To build the project run:
+2. Instala lo necesario:
 
 ```bash
-ng build
+npm install
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+3. Arráncalo:
 
 ```bash
-ng test
+npm start
 ```
 
-## Running end-to-end tests
+4. Abre `http://localhost:3000` en tu navegador.
 
-For end-to-end (e2e) testing, run:
+---
 
-```bash
-ng e2e
+## ¿Qué puedes hacer en la app?
+
+- Ver el catálogo de productos
+- Agregar productos al carrito
+- Registrarte e iniciar sesión
+- Ver el historial de tus pedidos
+
+---
+
+## Estructura de carpetas
+
+```
+tienda-online/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   └── index.js
+├── public/
+├── package.json
+└── README.md
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+---
 
-## Additional Resources
+## Autor
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Hecho por **Tu Nombre** — [GitHub](https://github.com/usuario)
